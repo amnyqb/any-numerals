@@ -4,17 +4,17 @@
   "description": "Write numbers in any script in HTML forms (Arabic, Farsi, Hindi, Chinese, Japanese, Roman and more); the form sends 0-9.",
   "keywords": ["numerals", "digits", "arabic", "farsi", "persian", "urdu", "hindi", "chinese", "japanese", "kanji", "roman-numerals", "i18n", "forms", "accessibility"],
   "license": "MIT AND Unicode-3.0",
-  "repository": "github:amnyqb/any-numerals",
+  "repository": { "type": "git", "url": "git+https://github.com/amnyqb/any-numerals.git" },
   "homepage": "https://github.com/amnyqb/any-numerals#readme",
   "main": "numerals.js",
   "unpkg": "numerals.min.js",
   "jsdelivr": "numerals.min.js",
   "exports": {
-    ".": { "import": "./index.mjs", "require": "./numerals.js" },
-    "./words": { "import": "./words.mjs", "require": "./numerals-words.js" },
+    ".": { "import": { "types": "./index.d.mts", "default": "./index.mjs" }, "require": "./numerals.js" },
+    "./words": { "import": { "types": "./words.d.mts", "default": "./words.mjs" }, "require": "./numerals-words.js" },
     "./*": "./*"
   },
-  "files": ["numerals.js", "numerals.min.js", "numerals-words.js", "index.mjs", "words.mjs", "demo.html", "LICENSE", "LICENSE-unicode.txt"],
+  "files": ["numerals.js", "numerals.min.js", "numerals-words.js", "index.mjs", "index.d.mts", "words.mjs", "words.d.mts", "demo.html", "LICENSE", "LICENSE-unicode.txt"],
   "sideEffects": true,
   "scripts": { "test": "node test.js" }
 }

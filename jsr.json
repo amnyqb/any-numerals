@@ -1,0 +1,12 @@
+{
+  "name": "@amnyqb/any-numerals",
+  "version": "1.0.0",
+  "license": "MIT AND Unicode-3.0",
+  "exports": {
+    ".": "./index.mjs",
+    "./words": "./words.mjs"
+  },
+  "publish": {
+    "include": ["README.md", "LICENSE", "LICENSE-unicode.txt", "jsr.json", "index.mjs", "index.d.mts", "words.mjs", "words.d.mts", "numerals.js", "numerals-words.js"]
+  }
+}

@@ -16,4 +16,5 @@ assert.ok(Number.isNaN(N.toNumber('1,5')));
 assert.strictEqual(N.toWords('3250', 'en'), 'three thousand two hundred fifty');
 assert.strictEqual(N.toWords('3250', 'ar'), 'ثلاثة آلاف ومائتان وخمسون');
 for (const lang of N.languages) assert.ok(N.toWords('-1234567.89', lang), lang);
+assert.strictEqual(require('./package.json').version, require('./jsr.json').version);
 console.log(`All tests passed: ${cases.length} translations, ${N.languages.length} languages.`);

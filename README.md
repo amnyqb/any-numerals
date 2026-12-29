@@ -1,8 +1,12 @@
+**English** · [العربية](https://github.com/amnyqb/any-numerals/blob/main/docs/README.ar.md) · [فارسی](https://github.com/amnyqb/any-numerals/blob/main/docs/README.fa.md) · [اردو](https://github.com/amnyqb/any-numerals/blob/main/docs/README.ur.md) · [हिन्दी](https://github.com/amnyqb/any-numerals/blob/main/docs/README.hi.md) · [বাংলা](https://github.com/amnyqb/any-numerals/blob/main/docs/README.bn.md) · [中文](https://github.com/amnyqb/any-numerals/blob/main/docs/README.zh.md) · [日本語](https://github.com/amnyqb/any-numerals/blob/main/docs/README.ja.md) · [Español](https://github.com/amnyqb/any-numerals/blob/main/docs/README.es.md) · [Français](https://github.com/amnyqb/any-numerals/blob/main/docs/README.fr.md) · [Português](https://github.com/amnyqb/any-numerals/blob/main/docs/README.pt.md) · [Русский](https://github.com/amnyqb/any-numerals/blob/main/docs/README.ru.md) · [Bahasa Indonesia](https://github.com/amnyqb/any-numerals/blob/main/docs/README.id.md)
+
 # any-numerals
 
 **Write numbers in your own script. No keyboard switching.**
 
 Many people have to change keyboard language just to enter a phone number or a PIN code. Add one attribute to a field and they no longer need to. 2.4 KB compressed, no dependencies, runs entirely in the browser and sends nothing anywhere.
+
+**Free for everyone.** Use it, change it and share it, even commercially, under the [MIT licence](LICENSE). [Try the demo](demo.html): download it and open it in a browser.
 
 | Typed | Sent |
 |---|---|
@@ -10,20 +14,47 @@ Many people have to change keyboard language just to enter a phone number or a P
 | ११०००१ | 110001 |
 | 二〇二六 | 2026 |
 
-HTML text fields keep showing what the user typed (١٢٣, १२३, 百二十三). Your form and scripts receive the translated value (`123`). Optionally, the number appears below the field with thousand separators and in words, in 97 languages and regional variants.
-
-## Install
-
-Copy `numerals.min.js` into your site, or link to it:
+## Quick start
 
 ```html
 <script src="https://cdn.jsdelivr.net/gh/amnyqb/any-numerals@main/numerals.min.js"></script>
+
+<input type="tel" name="phone" data-numerals>
 ```
 
-With npm, straight from GitHub:
+That is all. Fields keep showing what the user typed (١٢٣, १२३, 百二十三). Your form and scripts receive the translated value (`123`). Optionally, the number appears below the field with thousand separators and in words, in 97 languages and regional variants.
+
+## What it looks like
+
+**Phone in Arabic digits, PIN code in Hindi digits.** The form still sends 0-9:
+
+![A phone field containing Arabic digits and a PIN field containing Hindi digits, with the 0-9 digits the form sends shown under each](https://raw.githubusercontent.com/amnyqb/any-numerals/main/docs/images/phone-and-pin.png)
+
+**Optional: the number in words**, below the field:
+
+![A field containing Farsi digits; below it 1,234,567 written in English, Arabic, Farsi, Hindi, Chinese and Japanese](https://raw.githubusercontent.com/amnyqb/any-numerals/main/docs/images/number-in-words.png)
+
+<details>
+<summary>On a phone screen</summary>
+
+<img src="https://raw.githubusercontent.com/amnyqb/any-numerals/main/docs/images/on-a-phone.png" width="390" alt="The demo page on a phone, with Farsi, kanji and Japanese numbers typed into the fields">
+
+</details>
+
+## Install
+
+Use the link above, copy `numerals.min.js` into your site, or install from GitHub:
 
 ```bash
 npm install github:amnyqb/any-numerals
+```
+
+```bash
+pnpm add github:amnyqb/any-numerals
+```
+
+```bash
+yarn add any-numerals@https://github.com/amnyqb/any-numerals.git
 ```
 
 ```js
@@ -105,8 +136,9 @@ Numerals.toNumber('二百五', { lang: 'zh' });     // 250
 
 ## Contributing
 
-Run `npm test`. Corrections from native speakers are especially welcome.
+Run `npm test`. Corrections from native speakers are especially welcome: [open an issue](https://github.com/amnyqb/any-numerals/issues).
 
 ## Licence
 
-Code: MIT (`LICENSE`). Number-spelling data in `numerals-words.js`: Unicode-3.0 (`LICENSE-unicode.txt`).
+- **Code:** [MIT](LICENSE). Free to use, change, share and sell; just keep the licence notice.
+- **Number-spelling data** in `numerals-words.js`: [Unicode-3.0](LICENSE-unicode.txt), also free. If you use only `numerals.js`, it does not apply.
