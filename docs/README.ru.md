@@ -18,7 +18,7 @@
 ## Быстрый старт
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/amnyqb/any-numerals@main/numerals.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/any-numerals@1/numerals.min.js"></script>
 
 <input type="tel" name="phone" data-numerals>
 ```
@@ -39,8 +39,8 @@
 Число появляется под полем с разделителями тысяч и словами.
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/amnyqb/any-numerals@main/numerals.min.js"></script>
-<script src="https://cdn.jsdelivr.net/gh/amnyqb/any-numerals@main/numerals-words.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/any-numerals@1/numerals.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/any-numerals@1/numerals-words.js"></script>
 
 <input type="text" name="amount" data-numerals data-numerals-show>
 ```

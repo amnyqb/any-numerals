@@ -18,7 +18,7 @@ Banyak orang harus mengganti bahasa papan ketik hanya untuk mengisi nomor telepo
 ## Mulai cepat
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/amnyqb/any-numerals@main/numerals.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/any-numerals@1/numerals.min.js"></script>
 
 <input type="tel" name="phone" data-numerals>
 ```
@@ -39,8 +39,8 @@ Itu saja. Kolom tetap menampilkan apa yang diketik pengguna, dan formulir mengir
 Angka muncul di bawah kolom dengan pemisah ribuan dan dalam kata-kata.
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/amnyqb/any-numerals@main/numerals.min.js"></script>
-<script src="https://cdn.jsdelivr.net/gh/amnyqb/any-numerals@main/numerals-words.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/any-numerals@1/numerals.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/any-numerals@1/numerals-words.js"></script>
 
 <input type="text" name="amount" data-numerals data-numerals-show>
 ```

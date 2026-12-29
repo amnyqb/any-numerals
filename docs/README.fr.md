@@ -18,7 +18,7 @@ Beaucoup de personnes doivent changer la langue de leur clavier simplement pour 
 ## Démarrage rapide
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/amnyqb/any-numerals@main/numerals.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/any-numerals@1/numerals.min.js"></script>
 
 <input type="tel" name="phone" data-numerals>
 ```
@@ -39,8 +39,8 @@ C’est tout. Le champ conserve ce que l’utilisateur a saisi et le formulaire 
 Le nombre apparaît sous le champ, avec des séparateurs de milliers et en toutes lettres.
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/amnyqb/any-numerals@main/numerals.min.js"></script>
-<script src="https://cdn.jsdelivr.net/gh/amnyqb/any-numerals@main/numerals-words.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/any-numerals@1/numerals.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/any-numerals@1/numerals-words.js"></script>
 
 <input type="text" name="amount" data-numerals data-numerals-show>
 ```

@@ -17,7 +17,7 @@ Many people have to change keyboard language just to enter a phone number or a P
 ## Quick start
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/amnyqb/any-numerals@main/numerals.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/any-numerals@1/numerals.min.js"></script>
 
 <input type="tel" name="phone" data-numerals>
 ```
@@ -43,18 +43,22 @@ That is all. Fields keep showing what the user typed (١٢٣, १२३, 百二�
 
 ## Install
 
-Use the link above, copy `numerals.min.js` into your site, or install from GitHub:
+Use the link above, copy `numerals.min.js` into your site, or install it:
 
 ```bash
-npm install github:amnyqb/any-numerals
+npm install any-numerals
 ```
 
 ```bash
-pnpm add github:amnyqb/any-numerals
+pnpm add any-numerals
 ```
 
 ```bash
-yarn add any-numerals@https://github.com/amnyqb/any-numerals.git
+yarn add any-numerals
+```
+
+```bash
+bun add any-numerals
 ```
 
 ```js

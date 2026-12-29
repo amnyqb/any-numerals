@@ -18,7 +18,7 @@ Muchas personas tienen que cambiar el idioma del teclado solo para introducir un
 ## Inicio rápido
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/amnyqb/any-numerals@main/numerals.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/any-numerals@1/numerals.min.js"></script>
 
 <input type="tel" name="phone" data-numerals>
 ```
@@ -39,8 +39,8 @@ Eso es todo. El campo conserva lo que escribió el usuario y el formulario enví
 El número aparece debajo del campo, con separadores de miles y en palabras.
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/amnyqb/any-numerals@main/numerals.min.js"></script>
-<script src="https://cdn.jsdelivr.net/gh/amnyqb/any-numerals@main/numerals-words.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/any-numerals@1/numerals.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/any-numerals@1/numerals-words.js"></script>
 
 <input type="text" name="amount" data-numerals data-numerals-show>
 ```

@@ -18,7 +18,7 @@ Muitas pessoas precisam trocar o idioma do teclado só para digitar um número d
 ## Início rápido
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/amnyqb/any-numerals@main/numerals.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/any-numerals@1/numerals.min.js"></script>
 
 <input type="tel" name="phone" data-numerals>
 ```
@@ -39,8 +39,8 @@ Muitas pessoas precisam trocar o idioma do teclado só para digitar um número d
 O número aparece abaixo do campo, com separadores de milhar e por extenso.
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/amnyqb/any-numerals@main/numerals.min.js"></script>
-<script src="https://cdn.jsdelivr.net/gh/amnyqb/any-numerals@main/numerals-words.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/any-numerals@1/numerals.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/any-numerals@1/numerals-words.js"></script>
 
 <input type="text" name="amount" data-numerals data-numerals-show>
 ```
