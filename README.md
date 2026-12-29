@@ -6,6 +6,8 @@
 
 Many people have to change keyboard language just to enter a phone number or a PIN code. Add one attribute to a field and they no longer need to. 2.4 KB compressed, no dependencies, runs entirely in the browser and sends nothing anywhere.
 
+**68 digit sets, and words in 97 languages and variants.** [See the list](#supported-scripts-and-languages).
+
 **Free for everyone.** Use it, change it and share it, even commercially, under the [MIT licence](LICENSE). [Try the demo](demo.html): download it and open it in a browser.
 
 | Typed | Sent |
@@ -38,6 +40,50 @@ That is all. Fields keep showing what the user typed (١٢٣, १२३, 百二�
 <summary>On a phone screen</summary>
 
 <img src="https://raw.githubusercontent.com/amnyqb/any-numerals/main/docs/images/on-a-phone.png" width="390" alt="The demo page on a phone, with Farsi, kanji and Japanese numbers typed into the fields">
+
+</details>
+
+## Supported scripts and languages
+
+**Type** in any of the 68 digit sets in Unicode 15.1, plus Chinese and Japanese numbers and, if switched on, Roman numerals. **Show** the number in words in 97 languages and regional variants.
+
+<details>
+<summary>Scripts you can type in</summary>
+
+| Digits | 1 2 3 |
+|---|---|
+| Western (0-9) | 123 |
+| Arabic | ١٢٣ |
+| Farsi and Urdu | ۱۲۳ |
+| Hindi, Marathi and Nepali (Devanagari) | १२३ |
+| Bengali and Assamese | ১২৩ |
+| Punjabi (Gurmukhi) | ੧੨੩ |
+| Gujarati | ૧૨૩ |
+| Odia | ୧୨୩ |
+| Tamil | ௧௨௩ |
+| Telugu | ౧౨౩ |
+| Kannada | ೧೨೩ |
+| Malayalam | ൧൨൩ |
+| Thai | ๑๒๓ |
+| Lao | ໑໒໓ |
+| Tibetan | ༡༢༣ |
+| Burmese | ၁၂၃ |
+| Khmer | ១២៣ |
+| Chinese and Japanese | 一二三, 百二十三, 3万5千 |
+| Roman (`data-numerals="roman"`) | XIV |
+
+**Also:** N'Ko, Sinhala Lith, Myanmar Shan, Mongolian, Limbu, New Tai Lue, Tai Tham Hora, Tai Tham Tham, Balinese, Sundanese, Lepcha, Ol Chiki, Vai, Saurashtra, Kayah Li, Javanese, Myanmar Tai Laing, Cham, Meetei Mayek, Osmanya, Hanifi Rohingya, Brahmi, Sora Sompeng, Chakma, Sharada, Khudawadi, Newa, Tirhuta, Modi, Takri, Ahom, Warang Citi, Dives Akuru, Bhaiksuki, Masaram Gondi, Gunjala Gondi, Kawi, Mro, Tangsa, Pahawh Hmong, Nyiakeng Puachue Hmong, Wancho, Nag Mundari, Adlam.
+
+**Styled digits:** full-width １２３, segmented and five mathematical styles.
+
+Very new or rare scripts depend on the version of the visitor's browser.
+
+</details>
+
+<details>
+<summary>Languages for numbers in words (optional file)</summary>
+
+Afrikaans `af`, Akan `ak`, Albanian `sq`, Amharic `am`, Arabic `ar`, Armenian `hy`, Azerbaijani `az`, Bashkir `ba`, Belarusian `be`, Bengali `bn`, Bosnian `bs`, Bulgarian `bg`, Burmese `my`, Cantonese (Simplified) `yue-Hans`, Cantonese (Traditional) `yue`, Catalan `ca`, Chakma `ccp`, Cherokee `chr`, Chinese (Simplified) `zh`, Chinese (Traditional) `zh-Hant`, Chuvash `cv`, Croatian `hr`, Czech `cs`, Danish `da`, Dari `fa-AF`, Dutch `nl`, English `en`, English (India) `en-IN`, Esperanto `eo`, Estonian `et`, Ewe `ee`, Faroese `fo`, Farsi (Persian) `fa`, Filipino `fil`, Finnish `fi`, French `fr`, French (Belgium) `fr-BE`, French (Switzerland) `fr-CH`, Fula `ff`, Georgian `ka`, German `de`, German (Switzerland) `de-CH`, Greek `el`, Gujarati `gu`, Hebrew `he`, Hindi `hi`, Hungarian `hu`, Icelandic `is`, Indonesian `id`, Irish `ga`, Italian `it`, Japanese `ja`, Kalaallisut `kl`, Kannada `kn`, Kazakh `kk`, Khmer `km`, Korean `ko`, Kyrgyz `ky`, Lao `lo`, Latvian `lv`, Lithuanian `lt`, Luxembourgish `lb`, Macedonian `mk`, Malay `ms`, Malayalam `ml`, Maltese `mt`, Marathi `mr`, Nepali `ne`, Northern Luri `lrc`, Northern Sami `se`, Norwegian `no`, Norwegian (Nynorsk) `nn`, Odia `or`, Polish `pl`, Portuguese `pt`, Portuguese (Portugal) `pt-PT`, Punjabi `pa`, Quechua `qu`, Romanian `ro`, Russian `ru`, Serbian `sr`, Serbian (Latin) `sr-Latn`, Slovak `sk`, Slovenian `sl`, Spanish `es`, Sundanese `su`, Swahili `sw`, Swedish `sv`, Tamil `ta`, Telugu `te`, Thai `th`, Turkish `tr`, Ukrainian `uk`, Urdu `ur`, Venetian `vec`, Vietnamese `vi`, Welsh `cy`.
 
 </details>
 
