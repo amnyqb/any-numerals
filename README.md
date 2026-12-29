@@ -11,7 +11,7 @@ Many people have to change keyboard language just to enter a phone number or a P
 | Typed | Sent |
 |---|---|
 | ٠٩١٢٣٤٥٦٧٨٩ | 09123456789 |
-| ११०००१ | 110001 |
+| ५६००३४ | 560034 |
 | 二〇二六 | 2026 |
 
 ## Quick start
@@ -119,6 +119,7 @@ Numerals.toNumber('二百五', { lang: 'zh' });     // 250
 
 - **`input.value` is still the original text.** Use `Numerals.read(input)` instead.
 - **Set `lang="zh"` or `lang="ja"`** on the field or page. 二百五 is 250 in Chinese but 205 in Japanese. Without a language it is left untranslated rather than guessed.
+- **Some digits look alike but differ.** Hindi १ is 1, while Arabic ٩ is 9; Hindi ० is 0, while Arabic ٥ is 5. Each is a separate character, so the library never confuses them, even when the eye does.
 - **Unrecognised text is sent as typed**, so check values on the server.
 - **兆 is read as 10^12** (Japan, Taiwan). Mainland China sometimes uses it for 10^6. 京 and larger units are not supported.
 - **Words are the plain counting form**, from Unicode's CLDR 49.1 rules. Grammar that depends on the noun (gender, case) is not applied, so have a native speaker check before using them on cheques or contracts.

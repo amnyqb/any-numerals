@@ -12,7 +12,7 @@ Muchas personas tienen que cambiar el idioma del teclado solo para introducir un
 |---|---|
 | ٠٩١٢٣٤٥٦٧٨٩ | 09123456789 |
 | ۰۹۱۲۳۴۵۶۷۸۹ | 09123456789 |
-| ११०००१ | 110001 |
+| ५६००३४ | 560034 |
 | 二〇二六 | 2026 |
 
 ## Inicio rápido

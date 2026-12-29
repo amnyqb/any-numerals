@@ -12,7 +12,7 @@ Banyak orang harus mengganti bahasa papan ketik hanya untuk mengisi nomor telepo
 |---|---|
 | ٠٩١٢٣٤٥٦٧٨٩ | 09123456789 |
 | ۰۹۱۲۳۴۵۶۷۸۹ | 09123456789 |
-| ११०००१ | 110001 |
+| ५६००३४ | 560034 |
 | 二〇二六 | 2026 |
 
 ## Mulai cepat

@@ -12,7 +12,7 @@ Muitas pessoas precisam trocar o idioma do teclado só para digitar um número d
 |---|---|
 | ٠٩١٢٣٤٥٦٧٨٩ | 09123456789 |
 | ۰۹۱۲۳۴۵۶۷۸۹ | 09123456789 |
-| ११०००१ | 110001 |
+| ५६००३४ | 560034 |
 | 二〇二六 | 2026 |
 
 ## Início rápido
